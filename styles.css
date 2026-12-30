@@ -425,3 +425,10 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 @media (max-width: 760px) {
   .cert-photo img { aspect-ratio: 3 / 2; }
 }
+
+/* Colleges: university logos (images/colleges/*.svg) in each school card and above each table column */
+.college-logo { display: block; height: 52px; width: auto; max-width: 100%; margin-bottom: 14px; }
+.th-logo { display: block; height: 30px; width: auto; max-width: 180px; margin-bottom: 8px; padding: 4px 6px; background: #fff; border-radius: 3px; box-sizing: content-box; }
+@media (max-width: 760px) {
+  .college-logo { height: 40px; }
+}

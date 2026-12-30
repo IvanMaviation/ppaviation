@@ -24,6 +24,7 @@ Each section has its own link: `index.html#ppl`, `#career`, `#colleges` and so o
 | `styles.css` | Layout and the light aviation theme |
 | `images/takeoff.jpg` | Home page photo (public domain, Alf van Beem via Wikimedia Commons) |
 | `images/certs/` | One photo per certificate page; each page credits its photographer and license |
+| `images/colleges/` | University logos for the Colleges page (trademarks of each school, via Wikimedia Commons) |
 | `app.js` | Switching sections, checklists (saved in the browser), quiz |
 | `fonts.js` | Loads the Google Fonts without delaying the first paint |
 
