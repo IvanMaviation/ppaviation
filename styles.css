@@ -435,3 +435,15 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 @media (max-width: 760px) {
   .college-logo { height: 40px; }
 }
+
+/* Page transitions. app.js adds .enter-* to the view being shown; only its <main> moves, so the
+   top bar and the certificate route strip stay put. Along the route, forward legs slide in from
+   the right and earlier legs from the left; every other change fades up. Reduced motion turns
+   all of this off through the rule near the top of this file. */
+.view { overflow-x: clip; }
+.view.enter-fade > main { animation: view-fade .4s cubic-bezier(.2, .7, .2, 1) both; }
+.view.enter-next > main { animation: view-next .42s cubic-bezier(.2, .7, .2, 1) both; }
+.view.enter-prev > main { animation: view-prev .42s cubic-bezier(.2, .7, .2, 1) both; }
+@keyframes view-fade { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes view-next { from { opacity: 0; transform: translateX(44px); } to { opacity: 1; transform: none; } }
+@keyframes view-prev { from { opacity: 0; transform: translateX(-44px); } to { opacity: 1; transform: none; } }

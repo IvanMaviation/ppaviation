@@ -5,12 +5,31 @@
   if (!views.length) return;
   var CERTS = ["spc", "ppl", "ir", "cpl", "me", "cfi", "atp"];
   var navLinks = Array.prototype.slice.call(document.querySelectorAll(".topnav a"));
+  var current = null;
+  var ENTER = ["enter-fade", "enter-next", "enter-prev"];
+
+  // Entrance animation for the view being shown (styles.css: .view.enter-*).
+  // Moving along the certificate route slides forward or back; anything else fades up.
+  function animateIn(view, from, to) {
+    var a = CERTS.indexOf(from), b = CERTS.indexOf(to);
+    var dir = a >= 0 && b >= 0 ? (b > a ? "next" : "prev") : "fade";
+    ENTER.forEach(function (c) { view.classList.remove(c); });
+    void view.offsetWidth; // restart the animation if the same class is added again
+    view.classList.add("enter-" + dir);
+  }
+  views.forEach(function (v) {
+    v.addEventListener("animationend", function (e) {
+      if (e.target.parentNode === v) ENTER.forEach(function (c) { v.classList.remove(c); });
+    });
+  });
 
   function show(first) {
     var id = (location.hash || "").slice(1) || "home";
     var view = views.filter(function (v) { return v.getAttribute("data-view") === id; })[0];
     if (!view) { id = "home"; view = views[0]; }
     views.forEach(function (v) { v.hidden = v !== view; });
+    if (!first && id !== current) animateIn(view, current, id);
+    current = id;
     document.title = view.getAttribute("data-title");
     var navKey = CERTS.indexOf(id) >= 0 ? "spc" : id;
     navLinks.forEach(function (a) {
