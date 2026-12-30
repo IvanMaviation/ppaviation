@@ -410,3 +410,18 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
   .hero > .wrap { margin-top: 4px; }
   .photo-credit { top: 214px; bottom: auto; }
 }
+
+/* Certificate pages: one wide photo per leg (images/certs/*.jpg), cropped to a banner.
+   Each <img> carries its own object-position so the subject stays in frame. */
+.cert-photo { margin: 28px 0 0; }
+.cert-photo img {
+  display: block; width: 100%; height: auto; aspect-ratio: 21 / 8; object-fit: cover;
+  border-radius: 6px; border: 1px solid var(--rule); background: var(--accent-soft);
+}
+.cert-photo figcaption { margin-top: 8px; font-size: 14px; line-height: 1.5; color: var(--muted); max-width: 80ch; }
+.cert-photo .cap { color: var(--ink); }
+.cert-photo .credit { display: block; font-size: 12px; margin-top: 2px; }
+.cert-photo .credit a { color: inherit; }
+@media (max-width: 760px) {
+  .cert-photo img { aspect-ratio: 3 / 2; }
+}

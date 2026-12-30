@@ -23,6 +23,7 @@ Each section has its own link: `index.html#ppl`, `#career`, `#colleges` and so o
 | `index.html` | All the content; the address hash picks which section shows |
 | `styles.css` | Layout and the light aviation theme |
 | `images/takeoff.jpg` | Home page photo (public domain, Alf van Beem via Wikimedia Commons) |
+| `images/certs/` | One photo per certificate page; each page credits its photographer and license |
 | `app.js` | Switching sections, checklists (saved in the browser), quiz |
 | `fonts.js` | Loads the Google Fonts without delaying the first paint |
 
