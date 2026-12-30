@@ -428,7 +428,11 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
 
 /* Colleges: university logos (images/colleges/*.svg) in each school card and above each table column */
 .college-logo { display: block; height: 52px; width: auto; max-width: 100%; margin-bottom: 14px; }
-.th-logo { display: block; height: 30px; width: auto; max-width: 180px; margin-bottom: 8px; padding: 4px 6px; background: #fff; border-radius: 3px; box-sizing: content-box; }
+/* The school columns' header row is white so the logos (several have black lettering) sit on it directly.
+   Each logo shrinks to fit its column: at most 36px tall and never wider than the cell. */
+.cmp thead th:not(:first-child) { background: var(--panel); border-bottom: 3px solid var(--accent-deep); vertical-align: middle; padding-block: 14px; }
+.cmp thead th:first-child { border-bottom: 3px solid var(--accent-deep); }
+.th-logo { display: block; width: auto; height: auto; max-width: 100%; max-height: 36px; }
 @media (max-width: 760px) {
   .college-logo { height: 40px; }
 }
