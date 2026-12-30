@@ -345,3 +345,68 @@ footer p { margin: 0 0 6px; max-width: 70ch; }
   .pros-cons { grid-template-columns: 1fr; }
   .college { padding: 18px 16px; }
 }
+
+/* Home hero: real takeoff photo (images/takeoff.jpg). The photo is anchored right with its
+   left edge feathered into a blue sampled from the photo's own sky, so text sits on clean blue. */
+.hero {
+  --hero-sky-top: #4381c3;
+  --hero-sky-bottom: #4a7cb3;
+  background: linear-gradient(180deg, var(--hero-sky-top), var(--hero-sky-bottom));
+  color: #ffffff;
+  padding-block: 64px 52px;
+  border-bottom: 0;
+}
+/* Sized so the plane sits right of the headline column and above the route strip;
+   every edge is feathered so the photo's sky melts into the hero blue. */
+.hero-photo {
+  position: absolute; z-index: 0; top: 24px; right: 0;
+  width: min(60%, 1000px); height: auto; max-width: 100%;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 14%), linear-gradient(180deg, transparent 0%, #000 12%, #000 86%, transparent 100%);
+  -webkit-mask-composite: source-in;
+          mask-image: linear-gradient(90deg, transparent 0%, #000 14%), linear-gradient(180deg, transparent 0%, #000 12%, #000 86%, transparent 100%);
+          mask-composite: intersect;
+}
+@media (min-width: 761px) {
+  .hero .lede { max-width: 36ch; }
+  .hero h1 { max-width: 11ch; }
+}
+.hero::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(90deg, rgba(10, 32, 66, .55) 0%, rgba(10, 32, 66, .30) 38%, rgba(10, 32, 66, 0) 62%);
+}
+.hero > .wrap { position: relative; z-index: 2; }
+.hero .label { color: rgba(255, 255, 255, .85); }
+.hero h1 { color: #ffffff; text-shadow: 0 2px 18px rgba(10, 32, 66, .35); }
+.hero h1 em { color: var(--sign); }
+.hero .lede { color: rgba(255, 255, 255, .92); text-shadow: 0 1px 10px rgba(10, 32, 66, .35); }
+.hero .route a { color: #ffffff; }
+.hero .route .code { color: #ffffff; }
+.hero .route .name { color: rgba(255, 255, 255, .82); }
+.hero .route .hrs { color: #ffe08a; }
+.hero .route ol::before { border-top-color: rgba(255, 255, 255, .75); opacity: 1; }
+.hero .route ol::after { filter: brightness(0) invert(1); }
+.hero .route .wpt { background: #ffffff; border-color: #ffffff; color: var(--accent-deep); }
+.hero .route a:hover .wpt { box-shadow: 0 0 0 4px rgba(255, 255, 255, .3); }
+.hero .start { background: #ffffff; color: var(--accent-deep); font-weight: 700; }
+.hero .start:hover { background: var(--sign); color: var(--sign-ink); }
+.hero :focus-visible { outline-color: var(--sign); }
+.photo-credit {
+  position: absolute; z-index: 2; right: max(12px, env(safe-area-inset-right, 0px)); bottom: 8px; margin: 0;
+  font-size: 11px; color: rgba(255, 255, 255, .78); text-shadow: 0 1px 4px rgba(10, 32, 66, .6);
+}
+.photo-credit a { color: inherit; }
+
+@media (max-width: 760px) {
+  .hero { padding-block: 0 44px; }
+  .hero-photo {
+    position: relative; display: block; top: 0; width: 100%; height: 240px; max-width: none;
+    object-fit: cover; object-position: 45% 50%;
+    -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
+    -webkit-mask-composite: source-over;
+            mask-image: linear-gradient(180deg, #000 72%, transparent 100%);
+            mask-composite: add;
+  }
+  .hero::after { background: none; }
+  .hero > .wrap { margin-top: 4px; }
+  .photo-credit { top: 214px; bottom: auto; }
+}

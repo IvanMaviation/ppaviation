@@ -22,8 +22,8 @@ Each section has its own link: `index.html#ppl`, `#career`, `#colleges` and so o
 | --- | --- |
 | `index.html` | All the content; the address hash picks which section shows |
 | `styles.css` | Layout and the light aviation theme |
+| `images/takeoff.jpg` | Home page photo (public domain, Alf van Beem via Wikimedia Commons) |
 | `app.js` | Switching sections, checklists (saved in the browser), quiz |
-| `sky.js` | The animated cloud background on the home page (WebGL) |
 | `fonts.js` | Loads the Google Fonts without delaying the first paint |
 
 ## Disclaimer
