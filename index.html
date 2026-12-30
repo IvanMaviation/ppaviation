@@ -1,1 +1,509 @@
-<h1>Pilot Certificates and Ratings</h1>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pilot Certificates and Ratings</title>
+<meta name="color-scheme" content="light"><style>html,body{background:#f5f9fd;color:#0e2240;color-scheme:light}</style><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><script src="fonts.js?v=9"></script><link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body>
+<header class="topbar"><div class="wrap">
+<a class="brand" href="#home">Pilot Certificates <span>&amp;</span> Ratings</a>
+<nav class="topnav" aria-label="Site"><a href="#home">Overview</a><a href="#spc">Certificates</a><a href="#career">Career</a><a href="#colleges">Colleges</a><a href="#quiz">Quiz</a><a href="#glossary">Glossary</a></nav></div></header>
+<div class="view" data-view="home" data-title="Pilot Certificates and Ratings">
+<main>
+<section class="hero">
+<canvas id="sky" class="sky" aria-hidden="true"></canvas>
+<div class="flight" aria-hidden="true">
+<svg class="plane" viewBox="-300 0 900 200" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="fus" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#f3f6f9"/><stop offset=".8" stop-color="#c9d2dc"/><stop offset="1" stop-color="#9eabb9"/></linearGradient>
+<linearGradient id="fin" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a7ad8"/><stop offset="1" stop-color="#0a3d86"/></linearGradient>
+<linearGradient id="wing" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe5ec"/><stop offset="1" stop-color="#a7b3c1"/></linearGradient>
+<linearGradient id="eng" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f7fa"/><stop offset=".6" stop-color="#c4cdd8"/><stop offset="1" stop-color="#8996a6"/></linearGradient>
+<linearGradient id="trail" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".75" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="soft" x="-5%" y="-200%" width="110%" height="500%"><feGaussianBlur stdDeviation="2.2"/></filter>
+</defs>
+<rect x="-300" y="132" width="560" height="7" rx="3.5" fill="url(#trail)" filter="url(#soft)"/>
+<path d="M70 96 L26 106 L44 109 L112 99 Z" fill="#9aa7b6"/>
+<path d="M40 86 L130 80 L500 80 C545 80 578 92 579 104 C579 113 558 119 515 119 L160 119 C110 118 70 104 40 92 Z" fill="url(#fus)"/>
+<path d="M138 101 L540 101 C548 101 556 103 560 106 L150 106 C146 104 142 103 138 101 Z" fill="#1463c4"/>
+<path d="M60 86 L20 18 L50 16 L142 81 Z" fill="url(#fin)"/>
+<path d="M40 22 L48 20 L120 79 L108 80 Z" fill="#fff" opacity=".25"/>
+<g fill="#33475e"><rect x="170" y="90" width="5" height="6.5" rx="2"/><rect x="183" y="90" width="5" height="6.5" rx="2"/><rect x="196" y="90" width="5" height="6.5" rx="2"/><rect x="209" y="90" width="5" height="6.5" rx="2"/><rect x="222" y="90" width="5" height="6.5" rx="2"/><rect x="235" y="90" width="5" height="6.5" rx="2"/><rect x="248" y="90" width="5" height="6.5" rx="2"/><rect x="261" y="90" width="5" height="6.5" rx="2"/><rect x="274" y="90" width="5" height="6.5" rx="2"/><rect x="287" y="90" width="5" height="6.5" rx="2"/><rect x="300" y="90" width="5" height="6.5" rx="2"/><rect x="313" y="90" width="5" height="6.5" rx="2"/><rect x="326" y="90" width="5" height="6.5" rx="2"/><rect x="339" y="90" width="5" height="6.5" rx="2"/><rect x="352" y="90" width="5" height="6.5" rx="2"/><rect x="365" y="90" width="5" height="6.5" rx="2"/><rect x="378" y="90" width="5" height="6.5" rx="2"/><rect x="391" y="90" width="5" height="6.5" rx="2"/><rect x="404" y="90" width="5" height="6.5" rx="2"/><rect x="417" y="90" width="5" height="6.5" rx="2"/><rect x="430" y="90" width="5" height="6.5" rx="2"/><rect x="443" y="90" width="5" height="6.5" rx="2"/><rect x="456" y="90" width="5" height="6.5" rx="2"/><rect x="469" y="90" width="5" height="6.5" rx="2"/></g>
+<path d="M534 87 L555 89 L561 96 L537 95.5 Z" fill="#22344a"/>
+<path d="M486 84 h9 v24 h-9 z M150 84 h8 v22 h-8 z" fill="none" stroke="#aab6c3" stroke-width="1"/>
+<path d="M356 110 L232 170 L206 170 L284 113 Z" fill="url(#wing)"/>
+<path d="M232 170 L222 158 L230 157 L240 166 Z" fill="#0a3d86"/>
+<path d="M332 117 L318 128 L304 128 L316 116 Z" fill="#b6c0cc"/>
+<rect x="290" y="125" width="70" height="22" rx="11" fill="url(#eng)"/>
+<ellipse cx="358" cy="136" rx="4" ry="10" fill="#4a5a6e"/>
+<rect x="282" y="129" width="12" height="14" rx="4" fill="#7d8a9a"/>
+</svg>
+<span class="wisp w1"></span><span class="wisp w2"></span>
+</div>
+
+<div class="wrap">
+<div class="label">US &#xB7; FAA &#xB7; Student to airline</div>
+<h1>From first solo to the <em>left seat</em></h1>
+<p class="lede">The FAA certificates and ratings a pilot earns on the way to an airline job, in order. Pick a leg of the route to see what it lets you do, why you'd want it, and what it takes to get it.</p>
+<nav class="route big" aria-label="Certificate route"><ol><li><a href="#spc"><span class="wpt">1</span><span class="code">SPC</span><span class="name">Student Pilot Certificate</span><span class="hrs">age 16</span></a></li><li><a href="#ppl"><span class="wpt">2</span><span class="code">PPL</span><span class="name">Private Pilot License</span><span class="hrs">40 hrs</span></a></li><li><a href="#ir"><span class="wpt">3</span><span class="code">IR</span><span class="name">Instrument Rating</span><span class="hrs">40 hrs instrument</span></a></li><li><a href="#cpl"><span class="wpt">4</span><span class="code">CPL</span><span class="name">Commercial Pilot Certificate</span><span class="hrs">250 hrs</span></a></li><li><a href="#me"><span class="wpt">5</span><span class="code">ME</span><span class="name">Multi-Engine Rating</span><span class="hrs">checkride</span></a></li><li><a href="#cfi"><span class="wpt">6</span><span class="code">CFI</span><span class="name">Certified Flight Instructor</span><span class="hrs">250 hrs</span></a></li><li><a href="#atp"><span class="wpt">7</span><span class="code">ATP</span><span class="name">Airline Transport Pilot</span><span class="hrs">1,500 hrs</span></a></li></ol></nav>
+<a class="start" href="#spc">Start with the Student Pilot Certificate &#x2192;</a>
+</div></section>
+<section class="wrap home-grid">
+<div class="chart" role="figure" aria-label="Total flight time required by certificate">
+<h2>Total flight time, to scale</h2>
+<p>The minimum logged hours climb steeply. The ATP needs more than six times the flight time of a commercial certificate.</p>
+<div class="bars">
+<span class="bl">PPL</span><div class="bar-wrap"><div class="bar" style="width: calc(2.667% * .82)"></div><span class="bar-val">40</span></div>
+<span class="bl">CPL</span><div class="bar-wrap"><div class="bar" style="width: calc(16.667% * .82)"></div><span class="bar-val">250</span></div>
+<span class="bl">CFI</span><div class="bar-wrap"><div class="bar" style="width: calc(16.667% * .82)"></div><span class="bar-val">250</span></div>
+<span class="bl">ATP</span><div class="bar-wrap"><div class="bar max" style="width: 82%"></div><span class="bar-val">1,500</span></div>
+<div class="axis" style="width: 82%"><span>0</span><span>500</span><span>1,000</span><span>1,500 hrs</span></div>
+</div></div>
+<div><h2 class="sec">Every certificate</h2><div class="cards"><a class="card" href="#spc"><span class="label">Leg 1</span><span class="cardcode">SPC</span><span class="cardname">Student Pilot Certificate</span><span class="cardsum">The SPC lets you fly solo during training.</span></a><a class="card" href="#ppl"><span class="label">Leg 2</span><span class="cardcode">PPL</span><span class="cardname">Private Pilot License</span><span class="cardsum">Your first full pilot certificate.</span></a><a class="card" href="#ir"><span class="label">Leg 3</span><span class="cardcode">IR</span><span class="cardname">Instrument Rating</span><span class="cardsum">The IR removes the restriction to fly only in clear, visual weather conditions.</span></a><a class="card" href="#cpl"><span class="label">Leg 4</span><span class="cardcode">CPL</span><span class="cardname">Commercial Pilot Certificate</span><span class="cardsum">A CPL allows you to operate an aircraft for compensation.</span></a><a class="card" href="#me"><span class="label">Leg 5</span><span class="cardcode">ME</span><span class="cardname">Multi-Engine Rating</span><span class="cardsum">This rating qualifies you to fly as pilot-in-command of an aircraft with more than one engine.</span></a><a class="card" href="#cfi"><span class="label">Leg 6</span><span class="cardcode">CFI</span><span class="cardname">Certified Flight Instructor</span><span class="cardsum">Many pilots instruct to build the hours they need for the airlines.</span></a><a class="card" href="#atp"><span class="label">Leg 7</span><span class="cardcode">ATP</span><span class="cardname">Airline Transport Pilot</span><span class="cardsum">The ATP is the highest pilot certificate the FAA issues, and the one airlines hire on.</span></a></div></div>
+<div class="extras">
+<a class="card wide career-card" href="#career"><span class="label">Career path &#xB7; 7 steps</span><span class="cardcode">Airline pilot</span><span class="cardsum">How to go from your first license to First Officer at an airline or charter operator.</span></a>
+<a class="card wide" href="#colleges"><span class="label">4 schools compared</span><span class="cardcode">Colleges</span><span class="cardsum">Embry-Riddle, Purdue, Auburn and North Dakota: fleet, cost, admissions and airline partners.</span></a>
+<a class="card wide" href="#quiz"><span class="label">Pre-flight check</span><span class="cardcode">Quiz</span><span class="cardsum">Ten questions on ages, hours and tests from every leg.</span></a>
+<a class="card wide" href="#glossary"><span class="label">Terms of art</span><span class="cardcode">Glossary</span><span class="cardsum">PIC, IFR, nm, endorsement, checkride and more, in plain words.</span></a>
+</div>
+</section>
+</main>
+</div>
+<div class="view" data-view="spc" data-title="SPC &#xB7; Student Pilot Certificate" hidden>
+<div class="routebar"><div class="wrap"><nav class="route" aria-label="Certificate route"><ol><li class="here"><a href="#spc" aria-current="page"><span class="wpt">1</span><span class="code">SPC</span><span class="name">Student Pilot</span></a></li><li><a href="#ppl"><span class="wpt">2</span><span class="code">PPL</span><span class="name">Private Pilot</span></a></li><li><a href="#ir"><span class="wpt">3</span><span class="code">IR</span><span class="name">Instrument</span></a></li><li><a href="#cpl"><span class="wpt">4</span><span class="code">CPL</span><span class="name">Commercial</span></a></li><li><a href="#me"><span class="wpt">5</span><span class="code">ME</span><span class="name">Multi-Engine</span></a></li><li><a href="#cfi"><span class="wpt">6</span><span class="code">CFI</span><span class="name">Instructor</span></a></li><li><a href="#atp"><span class="wpt">7</span><span class="code">ATP</span><span class="name">Airline Transport</span></a></li></ol></nav></div></div>
+<main class="cert">
+<div class="wrap">
+<div class="cert-head">
+<span class="wpt big">SPC</span>
+<div><div class="label">Leg 1 of 7 &#xB7; Apply with the FAA</div><h1>Student Pilot Certificate</h1></div>
+</div>
+<p class="summary">The SPC lets you fly solo during training. That solo time counts toward your Private Pilot License.</p>
+<div class="grid2"><div class="col"><div class="block"><h3>Requirements</h3><ul class="checklist"><li><label><input type="checkbox" id="spc-1"><span>Be at least 16 years of age</span></label></li><li><label><input type="checkbox" id="spc-2"><span>Know English: be able to speak, write, and understand it</span></label></li><li><label><input type="checkbox" id="spc-3"><span>Receive an FAA medical certificate</span></label><ul><li>Hold, at a minimum, a third-class medical certificate</li></ul></li></ul><div class="progress"></div></div></div><div class="col"><div class="block"><h3>Why you need it</h3><ul class="why"><li>Solo flight training is not allowed without it</li><li>It is the first step toward the PPL</li></ul></div></div></div>
+<nav class="pager" aria-label="Previous and next"><a class="pg prev" href="#home"><span class="label">&#x2190; Back to</span><span class="pgname">Overview</span></a><a class="pg next" href="#ppl"><span class="label">Next leg &#x2192;</span><span class="pgname">PPL &#xB7; Private Pilot License</span></a></nav>
+</div>
+</main>
+</div>
+<div class="view" data-view="ppl" data-title="PPL &#xB7; Private Pilot License" hidden>
+<div class="routebar"><div class="wrap"><nav class="route" aria-label="Certificate route"><ol><li><a href="#spc"><span class="wpt">1</span><span class="code">SPC</span><span class="name">Student Pilot</span></a></li><li class="here"><a href="#ppl" aria-current="page"><span class="wpt">2</span><span class="code">PPL</span><span class="name">Private Pilot</span></a></li><li><a href="#ir"><span class="wpt">3</span><span class="code">IR</span><span class="name">Instrument</span></a></li><li><a href="#cpl"><span class="wpt">4</span><span class="code">CPL</span><span class="name">Commercial</span></a></li><li><a href="#me"><span class="wpt">5</span><span class="code">ME</span><span class="name">Multi-Engine</span></a></li><li><a href="#cfi"><span class="wpt">6</span><span class="code">CFI</span><span class="name">Instructor</span></a></li><li><a href="#atp"><span class="wpt">7</span><span class="code">ATP</span><span class="name">Airline Transport</span></a></li></ol></nav></div></div>
+<main class="cert">
+<div class="wrap">
+<div class="cert-head">
+<span class="wpt big">PPL</span>
+<div><div class="label">Leg 2 of 7 &#xB7; United States</div><h1>Private Pilot License</h1></div>
+</div>
+<p class="summary">Your first full pilot certificate. You meet the eligibility rules, log the required flight experience, then pass two FAA tests.</p>
+<div class="grid2"><div class="col"><div class="block"><h3>Requirements</h3><ul class="checklist"><li><label><input type="checkbox" id="ppl-1"><span>Be 17 years of age</span></label></li><li><label><input type="checkbox" id="ppl-2"><span>Read, speak, write, and understand English</span></label></li><li><label><input type="checkbox" id="ppl-3"><span>Hold a US student pilot, sport, or recreational pilot certificate</span></label></li><li><label><input type="checkbox" id="ppl-4"><span>Receive flight training and a logbook endorsement from an authorized instructor</span></label></li><li><label><input type="checkbox" id="ppl-5"><span>Meet the aeronautical experience requirements for the aircraft rating sought</span></label></li><li><label><input type="checkbox" id="ppl-6"><span>Pass a practical test for the aircraft rating sought</span></label></li></ul><div class="progress"></div></div></div><div class="col"><div class="block"><h3>Aeronautical experience</h3><div class="logbook"><table><thead><tr><th>Requirement</th><th class="n">Hours</th></tr></thead><tbody><tr><td>Total flight time</td><td class="n">40</td></tr><tr><td>Cross-country flight time</td><td class="n">3</td></tr><tr><td>Night flight time</td><td class="n">3</td></tr><tr><td>Instrument training</td><td class="n">3</td></tr><tr><td>Training with authorized instructor</td><td class="n">3</td></tr><tr><td>Solo flight time</td><td class="n">10</td></tr></tbody></table></div></div><div class="note"><strong>The two tests</strong>You finish with the FAA Private Pilot Knowledge Test and the FAA Practical Test.<div class="facts"><span class="fact"><b>60</b> scored questions</span><span class="fact"><b>2&#x2013;2.5</b> hr limit</span><span class="fact"><b>70%</b> to pass</span><span class="fact">about <b>$175</b></span></div></div></div></div>
+<nav class="pager" aria-label="Previous and next"><a class="pg prev" href="#spc"><span class="label">&#x2190; Previous leg</span><span class="pgname">SPC &#xB7; Student Pilot Certificate</span></a><a class="pg next" href="#ir"><span class="label">Next leg &#x2192;</span><span class="pgname">IR &#xB7; Instrument Rating</span></a></nav>
+</div>
+</main>
+</div>
+<div class="view" data-view="ir" data-title="IR &#xB7; Instrument Rating" hidden>
+<div class="routebar"><div class="wrap"><nav class="route" aria-label="Certificate route"><ol><li><a href="#spc"><span class="wpt">1</span><span class="code">SPC</span><span class="name">Student Pilot</span></a></li><li><a href="#ppl"><span class="wpt">2</span><span class="code">PPL</span><span class="name">Private Pilot</span></a></li><li class="here"><a href="#ir" aria-current="page"><span class="wpt">3</span><span class="code">IR</span><span class="name">Instrument</span></a></li><li><a href="#cpl"><span class="wpt">4</span><span class="code">CPL</span><span class="name">Commercial</span></a></li><li><a href="#me"><span class="wpt">5</span><span class="code">ME</span><span class="name">Multi-Engine</span></a></li><li><a href="#cfi"><span class="wpt">6</span><span class="code">CFI</span><span class="name">Instructor</span></a></li><li><a href="#atp"><span class="wpt">7</span><span class="code">ATP</span><span class="name">Airline Transport</span></a></li></ol></nav></div></div>
+<main class="cert">
+<div class="wrap">
+<div class="cert-head">
+<span class="wpt big">IR</span>
+<div><div class="label">Leg 3 of 7 &#xB7; Added after the PPL</div><h1>Instrument Rating</h1></div>
+</div>
+<p class="summary">The IR removes the restriction to fly only in clear, visual weather conditions. You learn to fly by reference to the instruments alone.</p>
+<div class="grid2"><div class="col"><div class="block"><h3>What you need to have</h3><ul class="checklist"><li><label><input type="checkbox" id="ir-1"><span>At least 50 hours of cross-country flights</span></label><ul><li>At least 10 of these hours must be in airplanes for an instrument-airplane rating</li></ul></li><li><label><input type="checkbox" id="ir-2"><span>40 hours of actual or simulated instrument time</span></label></li><li><label><input type="checkbox" id="ir-3"><span>15 hours of instrument flight training from an authorized instructor</span></label></li><li><label><input type="checkbox" id="ir-4"><span>At least one cross-country flight under IFR</span></label><ul><li>A distance of at least 250 nm along airways or ATC-directed routing</li><li>An instrument approach at each airport</li><li>Three different kinds of approaches using navigation systems</li></ul></li><li><label><input type="checkbox" id="ir-5"><span>At least 3 hours of instrument training</span></label></li></ul><div class="progress"></div></div></div><div class="col"><div class="block"><h3>Why you need an IR</h3><ul class="why"><li>Safety when the weather doesn't cooperate, such as unexpected clouds or low visibility</li><li>You need it to become a flight instructor who teaches instrument flying</li><li>You need it to fly as a commercial airline pilot</li></ul></div><div class="note"><strong>VFR vs IFR</strong>Without an IR you fly under Visual Flight Rules (VFR), navigating by looking outside. With it you can file and fly under Instrument Flight Rules (IFR) in clouds.</div></div></div>
+<nav class="pager" aria-label="Previous and next"><a class="pg prev" href="#ppl"><span class="label">&#x2190; Previous leg</span><span class="pgname">PPL &#xB7; Private Pilot License</span></a><a class="pg next" href="#cpl"><span class="label">Next leg &#x2192;</span><span class="pgname">CPL &#xB7; Commercial Pilot Certificate</span></a></nav>
+</div>
+</main>
+</div>
+<div class="view" data-view="cpl" data-title="CPL &#xB7; Commercial Pilot Certificate" hidden>
+<div class="routebar"><div class="wrap"><nav class="route" aria-label="Certificate route"><ol><li><a href="#spc"><span class="wpt">1</span><span class="code">SPC</span><span class="name">Student Pilot</span></a></li><li><a href="#ppl"><span class="wpt">2</span><span class="code">PPL</span><span class="name">Private Pilot</span></a></li><li><a href="#ir"><span class="wpt">3</span><span class="code">IR</span><span class="name">Instrument</span></a></li><li class="here"><a href="#cpl" aria-current="page"><span class="wpt">4</span><span class="code">CPL</span><span class="name">Commercial</span></a></li><li><a href="#me"><span class="wpt">5</span><span class="code">ME</span><span class="name">Multi-Engine</span></a></li><li><a href="#cfi"><span class="wpt">6</span><span class="code">CFI</span><span class="name">Instructor</span></a></li><li><a href="#atp"><span class="wpt">7</span><span class="code">ATP</span><span class="name">Airline Transport</span></a></li></ol></nav></div></div>
+<main class="cert">
+<div class="wrap">
+<div class="cert-head">
+<span class="wpt big">CPL</span>
+<div><div class="label">Leg 4 of 7 &#xB7; Fly for compensation</div><h1>Commercial Pilot Certificate</h1></div>
+</div>
+<p class="summary">A CPL allows you to operate an aircraft for compensation. This is the certificate that turns flying into a job.</p>
+<div class="grid2"><div class="col"><div class="block"><h3>What you need to have</h3><ul class="checklist"><li><label><input type="checkbox" id="cpl-1"><span>Hold a PPL</span></label></li><li><label><input type="checkbox" id="cpl-2"><span>Logbook endorsement to take the aeronautical knowledge test</span></label></li><li><label><input type="checkbox" id="cpl-3"><span>Logbook endorsement to take the practical test</span></label></li><li><label><input type="checkbox" id="cpl-4"><span>Pass the Commercial Pilot knowledge test</span></label></li><li><label><input type="checkbox" id="cpl-5"><span>Pass the Commercial Pilot practical test</span></label></li></ul><div class="progress"></div></div><div class="block"><h3>Why you need a CPL</h3><ul class="why"><li>So you can get paid to fly passengers</li></ul></div></div><div class="col"><div class="block"><h3>Hours you also need to log</h3><div class="logbook"><table><thead><tr><th>Requirement</th><th class="n">Hours</th></tr></thead><tbody><tr><td>Total flight time</td><td class="n">250</td></tr><tr><td>Pilot-in-command (PIC)</td><td class="n">100</td></tr><tr><td>Cross-country PIC</td><td class="n">50</td></tr><tr><td>Instrument training</td><td class="n">10</td></tr><tr><td>Technically Advanced Airplane (TAA)</td><td class="n">10</td></tr></tbody></table></div></div><div class="note"><strong>What makes an airplane a TAA</strong>An electronically advanced avionics system with an electronic Primary Flight Display, an electronic Multifunction Display, and a two-axis autopilot integrated with navigation and heading guidance. All of them must be continuously visible.</div></div></div>
+<nav class="pager" aria-label="Previous and next"><a class="pg prev" href="#ir"><span class="label">&#x2190; Previous leg</span><span class="pgname">IR &#xB7; Instrument Rating</span></a><a class="pg next" href="#me"><span class="label">Next leg &#x2192;</span><span class="pgname">ME &#xB7; Multi-Engine Rating</span></a></nav>
+</div>
+</main>
+</div>
+<div class="view" data-view="me" data-title="ME &#xB7; Multi-Engine Rating" hidden>
+<div class="routebar"><div class="wrap"><nav class="route" aria-label="Certificate route"><ol><li><a href="#spc"><span class="wpt">1</span><span class="code">SPC</span><span class="name">Student Pilot</span></a></li><li><a href="#ppl"><span class="wpt">2</span><span class="code">PPL</span><span class="name">Private Pilot</span></a></li><li><a href="#ir"><span class="wpt">3</span><span class="code">IR</span><span class="name">Instrument</span></a></li><li><a href="#cpl"><span class="wpt">4</span><span class="code">CPL</span><span class="name">Commercial</span></a></li><li class="here"><a href="#me" aria-current="page"><span class="wpt">5</span><span class="code">ME</span><span class="name">Multi-Engine</span></a></li><li><a href="#cfi"><span class="wpt">6</span><span class="code">CFI</span><span class="name">Instructor</span></a></li><li><a href="#atp"><span class="wpt">7</span><span class="code">ATP</span><span class="name">Airline Transport</span></a></li></ol></nav></div></div>
+<main class="cert">
+<div class="wrap">
+<div class="cert-head">
+<span class="wpt big">ME</span>
+<div><div class="label">Leg 5 of 7 &#xB7; AMEL &#xB7; Airplane multi-engine land</div><h1>Multi-Engine Rating</h1></div>
+</div>
+<p class="summary">This rating qualifies you to fly as pilot-in-command of an aircraft with more than one engine.</p>
+<div class="grid2"><div class="col"><div class="block"><h3>What you need to have</h3><ul class="checklist"><li><label><input type="checkbox" id="me-1"><span>Earn the required endorsements from an authorized instructor</span></label></li><li><label><input type="checkbox" id="me-2"><span>Pass a checkride with a pilot examiner to act as PIC of a multi-engine aircraft</span></label></li></ul><div class="progress"></div></div></div><div class="col"><div class="block"><h3>Why you should get it</h3><ul class="why"><li>Career advancement: most commercial airline jobs require it</li><li>Qualifies you to fly bigger, faster aircraft with greater range</li><li>The safety of having a second engine</li></ul></div></div></div>
+<nav class="pager" aria-label="Previous and next"><a class="pg prev" href="#cpl"><span class="label">&#x2190; Previous leg</span><span class="pgname">CPL &#xB7; Commercial Pilot Certificate</span></a><a class="pg next" href="#cfi"><span class="label">Next leg &#x2192;</span><span class="pgname">CFI &#xB7; Certified Flight Instructor</span></a></nav>
+</div>
+</main>
+</div>
+<div class="view" data-view="cfi" data-title="CFI &#xB7; Certified Flight Instructor" hidden>
+<div class="routebar"><div class="wrap"><nav class="route" aria-label="Certificate route"><ol><li><a href="#spc"><span class="wpt">1</span><span class="code">SPC</span><span class="name">Student Pilot</span></a></li><li><a href="#ppl"><span class="wpt">2</span><span class="code">PPL</span><span class="name">Private Pilot</span></a></li><li><a href="#ir"><span class="wpt">3</span><span class="code">IR</span><span class="name">Instrument</span></a></li><li><a href="#cpl"><span class="wpt">4</span><span class="code">CPL</span><span class="name">Commercial</span></a></li><li><a href="#me"><span class="wpt">5</span><span class="code">ME</span><span class="name">Multi-Engine</span></a></li><li class="here"><a href="#cfi" aria-current="page"><span class="wpt">6</span><span class="code">CFI</span><span class="name">Instructor</span></a></li><li><a href="#atp"><span class="wpt">7</span><span class="code">ATP</span><span class="name">Airline Transport</span></a></li></ol></nav></div></div>
+<main class="cert">
+<div class="wrap">
+<div class="cert-head">
+<span class="wpt big">CFI</span>
+<div><div class="label">Leg 6 of 7 &#xB7; CFI &#xB7; CFII &#xB7; MEI</div><h1>Certified Flight Instructor</h1></div>
+</div>
+<p class="summary">Many pilots instruct to build the hours they need for the airlines. Teaching also sharpens your own knowledge.</p>
+<div class="grid2"><div class="col"><div class="block"><h3>What you need to have</h3><ul class="checklist"><li><label><input type="checkbox" id="cfi-1"><span>Be 18 years old</span></label></li><li><label><input type="checkbox" id="cfi-2"><span>Know English</span></label></li><li><label><input type="checkbox" id="cfi-3"><span>Hold a CPL or airline transport pilot certificate with an IR</span></label></li><li><label><input type="checkbox" id="cfi-4"><span>Log at least 250 hours of flight time</span></label></li><li><label><input type="checkbox" id="cfi-5"><span>Hold a valid FAA third-class medical certificate (or higher)</span></label></li><li><label><input type="checkbox" id="cfi-6"><span>Logbook endorsement from an authorized instructor on the fundamentals of instructing</span></label></li><li><label><input type="checkbox" id="cfi-7"><span>Pass a knowledge test on the areas for the instructor rating sought</span></label></li></ul><div class="progress"></div></div></div><div class="col"><div class="block"><h3>Why you should get it</h3><ul class="why"><li>Gain experience and build flight time</li><li>Reinforce your own knowledge by teaching it to students</li></ul></div><div class="block"><h3>Types of instructor certificate</h3><div class="logbook"><table><thead><tr><th>Certificate</th><th>What it covers</th></tr></thead><tbody><tr><td><b>CFI</b> &#xB7; Certificated Flight Instructor</td><td>Single-engine aircraft</td></tr><tr><td><b>CFII</b> &#xB7; Flight Instructor&#x2013;Instrument</td><td>Teaching instrument flying</td></tr><tr><td><b>MEI</b> &#xB7; Multi-Engine Instructor</td><td>Multi-engine aircraft</td></tr></tbody></table></div></div></div></div>
+<nav class="pager" aria-label="Previous and next"><a class="pg prev" href="#me"><span class="label">&#x2190; Previous leg</span><span class="pgname">ME &#xB7; Multi-Engine Rating</span></a><a class="pg next" href="#atp"><span class="label">Next leg &#x2192;</span><span class="pgname">ATP &#xB7; Airline Transport Pilot</span></a></nav>
+</div>
+</main>
+</div>
+<div class="view" data-view="atp" data-title="ATP &#xB7; Airline Transport Pilot" hidden>
+<div class="routebar"><div class="wrap"><nav class="route" aria-label="Certificate route"><ol><li><a href="#spc"><span class="wpt">1</span><span class="code">SPC</span><span class="name">Student Pilot</span></a></li><li><a href="#ppl"><span class="wpt">2</span><span class="code">PPL</span><span class="name">Private Pilot</span></a></li><li><a href="#ir"><span class="wpt">3</span><span class="code">IR</span><span class="name">Instrument</span></a></li><li><a href="#cpl"><span class="wpt">4</span><span class="code">CPL</span><span class="name">Commercial</span></a></li><li><a href="#me"><span class="wpt">5</span><span class="code">ME</span><span class="name">Multi-Engine</span></a></li><li><a href="#cfi"><span class="wpt">6</span><span class="code">CFI</span><span class="name">Instructor</span></a></li><li class="here"><a href="#atp" aria-current="page"><span class="wpt">7</span><span class="code">ATP</span><span class="name">Airline Transport</span></a></li></ol></nav></div></div>
+<main class="cert">
+<div class="wrap">
+<div class="cert-head">
+<span class="wpt big">ATP</span>
+<div><div class="label">Leg 7 of 7 &#xB7; The top certificate</div><h1>Airline Transport Pilot</h1></div>
+</div>
+<p class="summary">The ATP is the highest pilot certificate the FAA issues, and the one airlines hire on.</p>
+<div class="grid2"><div class="col"><div class="block"><h3>What you need</h3><ul class="checklist"><li><label><input type="checkbox" id="atp-1"><span>Be at least 23 years old (US military pilots may apply at 21)</span></label></li><li><label><input type="checkbox" id="atp-2"><span>Know English</span></label></li><li><label><input type="checkbox" id="atp-3"><span>Hold a CPL with an IR, or military experience that qualifies for both</span></label></li><li><label><input type="checkbox" id="atp-4"><span>Medical certificate</span></label><ul><li>First class to act as pilot-in-command</li><li>Second class to act as second-in-command</li></ul></li><li><label><input type="checkbox" id="atp-5"><span>Log 1,500 hours of flight time</span></label></li><li><label><input type="checkbox" id="atp-6"><span>Complete an ATP certification training program</span></label></li><li><label><input type="checkbox" id="atp-7"><span>Pass the ATP knowledge test</span></label></li></ul><div class="progress"></div></div></div><div class="col"><div class="block" id="hours"><h3>Aeronautical experience</h3><div class="logbook"><table><thead><tr><th>Requirement</th><th class="n">Hours</th></tr></thead><tbody><tr><td>Total flight time</td><td class="n">1,500</td></tr><tr><td>Cross-country</td><td class="n">500</td></tr><tr><td>Pilot-in-command</td><td class="n">250</td></tr><tr><td>Night flight time</td><td class="n">100</td></tr><tr><td>Instrument training</td><td class="n">75</td></tr><tr><td>In class of rating sought</td><td class="n">50</td></tr></tbody></table></div></div><div class="block"><h3>Why you need it</h3><ul class="why"><li>Meets the hiring minimum for most regional airlines</li><li>Opens jobs with corporate and charter operators</li><li>Lets you instruct other pilots in air transport services and make logbook endorsements</li></ul></div></div></div>
+<nav class="pager" aria-label="Previous and next"><a class="pg prev" href="#cfi"><span class="label">&#x2190; Previous leg</span><span class="pgname">CFI &#xB7; Certified Flight Instructor</span></a><a class="pg next" href="#career"><span class="label">Next &#x2192;</span><span class="pgname">Becoming an airline pilot</span></a></nav>
+</div>
+</main>
+</div>
+<div class="view" data-view="career" data-title="Becoming an Airline Pilot" hidden>
+<main class="cert career"><div class="wrap">
+
+<div class="cert-head">
+<span class="wpt big">FO</span>
+<div><div class="label">Career path &#xB7; 7 steps</div><h1>Becoming an airline or charter pilot</h1></div>
+</div>
+<p class="summary">Airlines and charter operators hire pilots who hold the right certificates and have logged enough hours. These seven steps take you from your first license to the right-hand seat of a regional airliner as a First Officer.</p>
+
+<section class="logline" aria-label="Flight hours along the career path, to scale">
+<h2>Your logbook along the way</h2>
+<p>Flight hours from 0 to 1,500, drawn to scale. Airlines start interviewing pilots partway through the climb to the ATP minimum.</p>
+<div class="ll-scroll"><div class="ll">
+  <div class="ll-track">
+    <span class="ll-window" style="left: 33.333%; width: 66.667%"><span>Airline interview window &#xB7; 500&#x2013;1,500 hrs</span></span>
+    <span class="ll-fill"></span>
+  </div>
+  <span class="ll-mark" style="left: 2.667%"><i></i><b>PPL</b><em>40</em></span>
+  <span class="ll-mark" style="left: 16.667%"><i></i><b>CPL &#xB7; CFI</b><em>250</em></span>
+  <span class="ll-mark" style="left: 33.333%"><i></i><b>Interviews open</b><em>500</em></span>
+  <span class="ll-mark end" style="left: 100%"><i></i><b>ATP</b><em>1,500</em></span>
+</div></div>
+</section>
+
+<ol class="steps">
+  <li class="step">
+    <span class="wpt">1</span>
+    <div class="step-body">
+      <div class="step-top"><h2>Earn your Private Pilot License</h2><span class="chip">PPL</span></div>
+      <p>The PPL is the foundation everything else builds on. Every advanced certificate you earn later in your career starts from here.</p>
+      <a class="more" href="#ppl">PPL requirements &#x2192;</a>
+    </div>
+  </li>
+  <li class="step">
+    <span class="wpt">2</span>
+    <div class="step-body">
+      <div class="step-top"><h2>Earn an Instrument Rating</h2><span class="chip">IR</span></div>
+      <p>The IR lets you fly in all kinds of weather, not only clear skies. Airlines fly in clouds every day, so you need it to become an airline pilot.</p>
+      <a class="more" href="#ir">IR requirements &#x2192;</a>
+    </div>
+  </li>
+  <li class="step">
+    <span class="wpt">3</span>
+    <div class="step-body">
+      <div class="step-top"><h2>Earn a Commercial Pilot Certificate</h2><span class="chip">CPL</span></div>
+      <p>The commercial certificate makes you a commercial pilot, legally allowed to be paid to fly passengers.</p>
+      <a class="more" href="#cpl">CPL requirements &#x2192;</a>
+    </div>
+  </li>
+  <li class="step">
+    <span class="wpt">4</span>
+    <div class="step-body">
+      <div class="step-top"><h2>Earn a Flight Instructor Certificate</h2><span class="chip">CFI</span></div>
+      <p>Instructing lets you make a living by teaching others to fly while you build hours. It also shows you know every step of flying well enough to teach it.</p>
+      <a class="more" href="#cfi">CFI requirements &#x2192;</a>
+    </div>
+  </li>
+  <li class="step">
+    <span class="wpt">5</span>
+    <div class="step-body">
+      <div class="step-top"><h2>Get a Multi-Engine Rating</h2><span class="chip">ME</span></div>
+      <p>This gives you the certification to fly airplanes with more than one engine, which is what airlines and most charter operators fly.</p>
+      <a class="more" href="#me">Multi-Engine requirements &#x2192;</a>
+    </div>
+  </li>
+  <li class="step">
+    <span class="wpt">6</span>
+    <div class="step-body">
+      <div class="step-top"><h2>Build your flight hours</h2><span class="chip">1,500 hrs</span></div>
+      <p>Log the flight experience needed for an Airline Transport Pilot certificate: a minimum of 1,500 flight hours.</p>
+      <div class="milestone">
+        <span class="sign">500&#x2013;1,500 hrs</span>
+        <div>
+          <strong>Interview with your airline</strong>
+          <p>Once you have between 500 and 1,500 flight hours, schedule an interview with the airline you want to fly for, to become a First Officer. Complete the interview and you get a conditional offer of employment.</p>
+        </div>
+      </div>
+      <a class="more" href="#atp">ATP hour requirements &#x2192;</a>
+    </div>
+  </li>
+  <li class="step final">
+    <span class="wpt">7</span>
+    <div class="step-body">
+      <div class="step-top"><h2>Earn your ATP and fly for an airline</h2><span class="chip">ATP</span></div>
+      <p>Once you meet every requirement for the Airline Transport Pilot certificate, you are eligible to fly as an airline pilot for most regional commercial airlines.</p>
+      <a class="more" href="#atp">ATP requirements &#x2192;</a>
+    </div>
+  </li>
+</ol>
+
+<nav class="pager" aria-label="Previous and next"><a class="pg prev" href="#atp"><span class="label">&#x2190; Previous</span><span class="pgname">ATP &#xB7; Airline Transport Pilot</span></a><a class="pg next" href="#colleges"><span class="label">Next &#x2192;</span><span class="pgname">Colleges</span></a></nav>
+</div></main>
+</div>
+<div class="view" data-view="colleges" data-title="Aviation Colleges" hidden>
+<main class="cert colleges"><div class="wrap">
+
+<div class="cert-head">
+<span class="wpt big">EDU</span>
+<div><div class="label">4 schools &#xB7; flight programs</div><h1>Colleges</h1></div>
+</div>
+<p class="summary">Four universities with professional flight programs, compared on fleet, cost, admissions, scholarships and the airlines they partner with.</p>
+
+<nav class="jump" aria-label="Jump to a college">
+  <button type="button" data-jump="col-erau">Embry-Riddle</button>
+  <button type="button" data-jump="col-purdue">Purdue</button>
+  <button type="button" data-jump="col-auburn">Auburn</button>
+  <button type="button" data-jump="col-und">North Dakota</button>
+</nav>
+
+<section class="compare" aria-label="Side-by-side comparison">
+<h2 class="sec">At a glance</h2>
+<div class="logbook cmp-scroll"><table class="cmp">
+<thead><tr><th scope="col"></th><th scope="col">Embry-Riddle</th><th scope="col">Purdue</th><th scope="col">Auburn</th><th scope="col">North Dakota</th></tr></thead>
+<tbody>
+<tr><th scope="row">Home airport</th><td class="code">KDAB &#xB7; KPRC</td><td class="code">KLAF</td><td class="code">KAUO</td><td class="code">KGFK</td></tr>
+<tr><th scope="row">Training fleet</th><td><b>170+</b> aircraft</td><td><b>20&#x2013;28</b> aircraft</td><td>Not published (Cessna 172SP, Piper Seminole)</td><td><b>120</b> aircraft, mostly Piper</td></tr>
+<tr><th scope="row">Cost</th><td><b>~$120,000</b> a year, plus $13,000&#x2013;17,000 living</td><td><b>~$175,000</b> total, incl. training and flight fees</td><td><b>$180,000&#x2013;250,000+</b> total, incl. flights, tuition, housing</td><td><b>$94,000&#x2013;104,000</b> flight training total, plus $13,477 a year tuition</td></tr>
+<tr><th scope="row">Acceptance</th><td>65% Daytona &#xB7; 76% Prescott &#xB7; 58% online</td><td><b>7.7%</b> (College of Aviation)</td><td>46&#x2013;50% (whole university)</td><td>82&#x2013;90% (whole university); flight is more selective</td></tr>
+<tr><th scope="row">GPA</th><td>3.5&#x2013;4.0</td><td>3.90&#x2013;4.0</td><td>3.87&#x2013;4.33</td><td>3.25 recommended</td></tr>
+<tr><th scope="row">SAT / ACT</th><td>Test-optional; typical SAT 1160&#x2013;1380, ACT 24&#x2013;30</td><td>SAT 1278&#x2013;1460, ACT 29&#x2013;32</td><td>SAT 1280&#x2013;1370, ACT 28&#x2013;32</td><td>Not required</td></tr>
+<tr><th scope="row">Summer camp</th><td>Yes: LiftOff to Aviation, SunFlight</td><td>Ran one in 2023; unclear now</td><td>Yes: youth aviation camp</td><td>Yes: International Aerospace Camp</td></tr>
+<tr><th scope="row">Getting there</th><td>Easy drive to Daytona</td><td>Fly to Lafayette, IN: $327&#x2013;770+</td><td>Fly to Columbus, GA: $188&#x2013;381, then 40 min drive</td><td>Fly to Grand Forks: $656&#x2013;920+, with connections</td></tr>
+</tbody>
+</table></div>
+<p class="fine">Schools quote costs differently: some per year, some for the whole degree. Compare the units, not just the numbers.</p>
+</section>
+
+<!-- Embry-Riddle -->
+<article class="college" id="col-erau">
+<header class="college-head">
+  <div><div class="label">Daytona Beach, FL &#xB7; Prescott, AZ &#xB7; Online</div><h2>Embry-Riddle Aeronautical University</h2></div>
+  <span class="tag-air">KDAB &#xB7; KPRC</span>
+</header>
+<div class="stats">
+  <div><span class="label">Fleet</span><b>170+</b><small>aircraft</small></div>
+  <div><span class="label">Cost</span><b>~$120k</b><small>per year</small></div>
+  <div><span class="label">Acceptance</span><b>65%</b><small>Daytona</small></div>
+  <div><span class="label">GPA</span><b>3.5&#x2013;4.0</b><small>test-optional</small></div>
+</div>
+<div class="grid2">
+  <div class="col">
+    <div class="block"><h3>Programs</h3><p>Many programs, including aeronautics. <a href="https://erau.edu/academics/degrees-and-programs" target="_blank" rel="noopener">Degrees and programs &#x2197;</a></p></div>
+    <div class="block"><h3>Admissions</h3><ul class="why">
+      <li>Acceptance: 65% Daytona, 76% Prescott, 58% online</li>
+      <li>GPA of 3.5&#x2013;4.0 needed</li>
+      <li>Test-optional, but competitive students usually have SAT 1160&#x2013;1380 or ACT 24&#x2013;30</li>
+    </ul></div>
+    <div class="block"><h3>Cost</h3><ul class="why">
+      <li>About $120,000 a year</li>
+      <li>Living costs of $13,000&#x2013;17,000 on top of tuition, depending on where you stay</li>
+      <li>A slight discount for Florida residents at the Daytona campus</li>
+    </ul></div>
+    <div class="block"><h3>Getting there</h3><p>An easy drive to the Daytona campus.</p></div>
+  </div>
+  <div class="col">
+    <div class="block"><h3>Scholarships</h3><ul class="why">
+      <li><b>Boeing Scholars Program:</b> $7,500 a year</li>
+      <li><b>Golden / Diamond Eagle Scholarship:</b> $20,000 a year</li>
+    </ul><p><a href="https://erau.edu/admissions/financial-aid/types-of-aid/scholarships" target="_blank" rel="noopener">All scholarships &#x2197;</a></p></div>
+    <div class="block"><h3>Summer programs</h3><p>Several, including LiftOff to Aviation and SunFlight. <a href="https://www.enrole.com/eraucamps/jsp/index.jsp?categoryId=C16CC5B8" target="_blank" rel="noopener">Summer camps &#x2197;</a></p></div>
+    <div class="block"><h3>Student life</h3><div class="pros-cons">
+      <div class="pro"><span class="label">Positives</span><ul><li>Rigorous coursework that pays off in excellent job placement</li><li>Great facilities on every campus</li></ul></div>
+      <div class="con"><span class="label">Challenges</span><ul><li>Mostly male student body</li><li>Limited social life</li></ul></div>
+    </div></div>
+  </div>
+</div>
+<div class="airlines"><span class="label">Airline partners</span><div class="chips"><span>Delta</span><span>American</span><span>United</span></div></div>
+</article>
+
+<!-- Purdue -->
+<article class="college" id="col-purdue">
+<header class="college-head">
+  <div><div class="label">West Lafayette, IN &#xB7; Purdue Polytechnic</div><h2>Purdue University</h2></div>
+  <span class="tag-air">KLAF</span>
+</header>
+<div class="stats">
+  <div><span class="label">Fleet</span><b>20&#x2013;28</b><small>aircraft</small></div>
+  <div><span class="label">Cost</span><b>~$175k</b><small>whole degree</small></div>
+  <div><span class="label">Acceptance</span><b>7.7%</b><small>aviation</small></div>
+  <div><span class="label">GPA</span><b>3.90&#x2013;4.0</b><small>SAT 1278&#x2013;1460</small></div>
+</div>
+<div class="grid2">
+  <div class="col">
+    <div class="block"><h3>Programs</h3><p>Aviation degrees, including many aviation-related majors. <a href="https://polytechnic.purdue.edu/academic-areas/satt" target="_blank" rel="noopener">School of Aviation and Transportation Technology &#x2197;</a></p></div>
+    <div class="block"><h3>Admissions</h3><ul class="why">
+      <li>Acceptance rate of 7.7% to the College of Aviation</li>
+      <li>GPA of 3.90&#x2013;4.0</li>
+      <li>SAT 1278&#x2013;1460 or ACT 29&#x2013;32</li>
+    </ul></div>
+    <div class="block"><h3>Cost</h3><ul class="why">
+      <li>About $175,000 for your whole time at Purdue, including training and flight fees</li>
+      <li>On-campus housing: $6,739&#x2013;13,812 a year</li>
+      <li>Off-campus housing: $400&#x2013;875 a month</li>
+    </ul></div>
+    <div class="block"><h3>Getting there</h3><p>Flights to Lafayette, Indiana start at $327&#x2013;770+, depending on the airline and connections.</p></div>
+  </div>
+  <div class="col">
+    <div class="block"><h3>Scholarships</h3><p>Institutional, donor-funded and need-based aid through the Purdue Division of Financial Aid, including:</p><ul class="why">
+      <li><b>Frank E. and Patricia A. Bailey Aviation Scholarship:</b> undergraduate professional flight students with financial need; preference for residents of Fulton County, Indiana</li>
+      <li><b>Amelia Earhart Scholarship:</b> awarded yearly by Purdue Libraries for leadership, potential and a strong GPA</li>
+      <li><b>General James H. Doolittle Scholarship:</b> upper-level and graduate students in aerospace science, aeronautical engineering or related fields</li>
+    </ul></div>
+    <div class="block"><h3>Summer programs</h3><p>Purdue ran an aviation summer program for high school students in 2023. It's unclear whether it still runs.</p></div>
+    <div class="block"><h3>Student life</h3><div class="pros-cons">
+      <div class="pro"><span class="label">Positives</span><ul><li>Top-tier, high-value STEM and engineering school</li><li>Intense academics</li></ul></div>
+      <div class="con"><span class="label">Challenges</span><ul><li>Housing shortages</li><li>Cold Midwestern winters</li><li>High-stress workload</li></ul></div>
+    </div></div>
+  </div>
+</div>
+<div class="airlines"><span class="label">Airline partners</span><div class="chips"><span>United</span><span>PSA Airlines</span><span>Envoy Air</span><span>NetJets</span><span>Frontier</span><span>SkyWest</span></div></div>
+</article>
+
+<!-- Auburn -->
+<article class="college" id="col-auburn">
+<header class="college-head">
+  <div><div class="label">Auburn, AL &#xB7; School of Aviation</div><h2>Auburn University</h2></div>
+  <span class="tag-air">KAUO</span>
+</header>
+<div class="stats">
+  <div><span class="label">Fleet</span><b>C172 &#xB7; PA-44</b><small>size not published</small></div>
+  <div><span class="label">Cost</span><b>$180&#x2013;250k+</b><small>four years</small></div>
+  <div><span class="label">Acceptance</span><b>46&#x2013;50%</b><small>university</small></div>
+  <div><span class="label">GPA</span><b>3.87&#x2013;4.33</b><small>SAT 1280&#x2013;1370</small></div>
+</div>
+<div class="grid2">
+  <div class="col">
+    <div class="block"><h3>Programs</h3><p>A professional aviation program in the Department of Aviation. <a href="https://bulletin.auburn.edu/undergraduate/collegeofliberalarts/departmentofaviation/" target="_blank" rel="noopener">Department of Aviation &#x2197;</a></p></div>
+    <div class="block"><h3>Fleet</h3><p>Fleet size isn't published. Students train in Cessna 172SPs and Piper PA-44-180 Seminoles (twin-engine).</p></div>
+    <div class="block"><h3>Admissions</h3><ul class="why">
+      <li>Acceptance rate of 46&#x2013;50% for the whole university (not specific to aviation)</li>
+      <li>GPA of 3.87&#x2013;4.33</li>
+      <li>SAT 1280&#x2013;1370 or ACT 28&#x2013;32</li>
+    </ul></div>
+    <div class="block"><h3>Cost</h3><ul class="why">
+      <li>$180,000&#x2013;250,000+ over four years, including flights, tuition, fees and housing</li>
+      <li>On-campus cost of about $63,540 a year, including tuition and fees</li>
+    </ul></div>
+    <div class="block"><h3>Getting there</h3><p>The closest commercial airport is Columbus, Georgia (CSG), about a 40-minute drive. Round trips run about $188&#x2013;381.</p></div>
+  </div>
+  <div class="col">
+    <div class="block"><h3>Scholarships</h3><p>Through the Auburn University Scholarship Opportunity Manager (AUSOM):</p><ul class="why">
+      <li><b>Bessie Coleman Annual Scholarship:</b> supports up to 10 professional flight and aviation management students a year</li>
+      <li><b>Aviation Management Advisory Board Endowed Scholarship:</b> for students in management training within the aviation program</li>
+      <li><b>Beech Aircraft Foundation Endowed Scholarship:</b> for qualifying aviation students</li>
+    </ul>
+    <p class="sub">Also worth a look:</p>
+    <ul class="why">
+      <li><b>ALPA Cleared to Dream:</b> a public scholarship directory recommended for Auburn aviation students</li>
+      <li><b>UAA and NBAA:</b> industry associations with networking and regional awards</li>
+      <li><b>United Aviate and Delta Propel:</b> airline career pipelines with structured progression and hiring incentives</li>
+    </ul></div>
+    <div class="block"><h3>Summer programs</h3><p>An aviation camp for high schoolers. <a href="https://outreach.auburn.edu/opce/auburnyouthprograms/aviation.php" target="_blank" rel="noopener">Youth aviation camp &#x2197;</a></p></div>
+    <div class="block"><h3>Student life</h3><div class="pros-cons">
+      <div class="pro"><span class="label">Positives</span><ul><li>Huge school spirit around football and traditions</li><li>Tight-knit "Auburn Family" feel</li><li>Supportive professors</li><li>Safe, active college town</li></ul></div>
+      <div class="con"><span class="label">Challenges</span><ul><li>Greek life dominates the social scene</li><li>Less racial and political diversity</li><li>Competition for housing and rising costs</li></ul></div>
+    </div></div>
+  </div>
+</div>
+<div class="airlines"><span class="label">Airline partners</span><div class="chips"><span>Delta</span><span>United</span><span>Southwest</span><span>JetBlue</span><span>Envoy Air</span><span>Republic Airways</span><span>SkyWest</span><span>Endeavor Air</span></div></div>
+</article>
+
+<!-- North Dakota -->
+<article class="college" id="col-und">
+<header class="college-head">
+  <div><div class="label">Grand Forks, ND &#xB7; John D. Odegaard School</div><h2>University of North Dakota</h2></div>
+  <span class="tag-air">KGFK</span>
+</header>
+<div class="stats">
+  <div><span class="label">Fleet</span><b>120</b><small>mostly Piper</small></div>
+  <div><span class="label">Flight fees</span><b>$94&#x2013;104k</b><small>+ $13,477/yr tuition</small></div>
+  <div><span class="label">Acceptance</span><b>82&#x2013;90%</b><small>university</small></div>
+  <div><span class="label">GPA</span><b>3.25</b><small>no SAT/ACT needed</small></div>
+</div>
+<div class="grid2">
+  <div class="col">
+    <div class="block"><h3>Programs</h3><p>Many aviation programs, including a B.S. in Commercial Aviation. <a href="https://aero.und.edu/aviation/index.html" target="_blank" rel="noopener">Department of Aviation &#x2197;</a></p></div>
+    <div class="block"><h3>Admissions</h3><ul class="why">
+      <li>Acceptance rate of 82&#x2013;90% for the whole university; commercial aviation is a little more selective because of limited aircraft</li>
+      <li>SAT and ACT not required (you can still send scores for course placement and scholarships)</li>
+      <li>3.25 unweighted GPA recommended for Commercial Aviation; 2.75 for general admission</li>
+      <li>Keep at least a 2.6 GPA to move on to upper-level flight courses</li>
+    </ul></div>
+    <div class="block"><h3>Cost</h3><ul class="why">
+      <li>Flight training and labs: about $94,000&#x2013;104,000 for the whole degree</li>
+      <li>Tuition: about $13,477 a year</li>
+      <li>On-campus dorm: $11,400&#x2013;11,800 a year, including a standard meal plan</li>
+    </ul></div>
+    <div class="block"><h3>Getting there</h3><p>Round trips from Gainesville to Grand Forks run $656&#x2013;920+, with multiple connections.</p></div>
+  </div>
+  <div class="col">
+    <div class="block"><h3>Scholarships</h3><p>Named and donor-funded awards through the UND Scholarship Central portal:</p><ul class="why">
+      <li><b>Seymour (Si) Robin Foundation Aviation Scholarship:</b> over $130,000 across four years for incoming first-years in Commercial Aviation or Unmanned Aircraft Systems with financial need</li>
+      <li><b>OMEGA Aviation Scholarship:</b> $5,000 for aviation students who've completed a semester with a 3.0 GPA or higher</li>
+      <li><b>Jared Herndon Aviation Scholarship:</b> freshmen and sophomores in Commercial Aviation, Aviation Management or Airport Management</li>
+      <li><b>MACH Aviation Scholarship:</b> aviation majors, often with preference for members of Women in Aviation</li>
+    </ul>
+    <p class="sub">Other support:</p>
+    <ul class="why">
+      <li><b>Automatic freshman academic scholarships</b> based on your unweighted high school GPA</li>
+      <li><b>Army ROTC Flight Program:</b> covers 100% of flight fees for contracted cadets</li>
+    </ul></div>
+    <div class="block"><h3>Summer programs</h3><p>The International Aerospace Camp for high schoolers. <a href="https://aero.und.edu/aerocamp.html" target="_blank" rel="noopener">Aerospace camp &#x2197;</a></p></div>
+    <div class="block"><h3>Student life</h3><div class="pros-cons">
+      <div class="pro"><span class="label">Positives</span><ul><li>Friendly and affordable</li><li>Strong community feel</li><li>Top-tier aviation program</li><li>Safe campus</li></ul></div>
+      <div class="con"><span class="label">Challenges</span><ul><li>Harsh winters</li><li>Limited diversity in town</li><li>Parking hassles</li></ul></div>
+    </div></div>
+  </div>
+</div>
+<div class="airlines"><span class="label">Airline partners</span><div class="chips"><span>United (Aviate)</span><span>Delta</span><span>Frontier</span><span>JetBlue</span><span>SkyWest</span><span>Allegiant</span><span>Sun Country</span><span>Republic Airways</span><span>Horizon Air</span><span>Air Wisconsin</span><span>Endeavor Air</span></div></div>
+</article>
+
+<p class="fine">Figures come from each school's website and from search summaries, gathered in late 2026. Tuition, fees, acceptance rates and airline partnerships change every year, so confirm with the school before you apply.</p>
+
+<nav class="pager" aria-label="Previous and next"><a class="pg prev" href="#career"><span class="label">&#x2190; Previous</span><span class="pgname">Becoming an airline pilot</span></a><a class="pg next" href="#quiz"><span class="label">Next &#x2192;</span><span class="pgname">Test yourself</span></a></nav>
+</div></main>
+</div>
+<div class="view" data-view="quiz" data-title="Pilot Certificate Quiz" hidden>
+<main class="cert"><div class="wrap">
+<div class="quiz-head"><div><div class="label">Pre-flight check</div><h1>Test yourself</h1></div>
+<div class="quiz-tools"><span class="score" aria-live="polite"><b id="score">0</b> / <span id="total">0</span> correct</span><button class="reset" id="reset" type="button">Start over</button></div></div>
+<div class="quiz" id="quiz-list"></div>
+<nav class="pager" aria-label="Previous and next"><a class="pg prev" href="#colleges"><span class="label">&#x2190; Previous</span><span class="pgname">Colleges</span></a><a class="pg next" href="#glossary"><span class="label">Next &#x2192;</span><span class="pgname">Glossary</span></a></nav>
+</div></main>
+</div>
+<div class="view" data-view="glossary" data-title="Pilot Glossary" hidden>
+<main class="cert"><div class="wrap">
+<div class="label">Terms of art</div><h1>Glossary</h1>
+<dl class="gloss"><div><dt>PIC</dt><dd>Pilot-in-command: the pilot with final authority and responsibility for the flight.</dd></div><div><dt>SIC</dt><dd>Second-in-command: the co-pilot, or first officer, on a crewed aircraft.</dd></div><div><dt>VFR</dt><dd>Visual Flight Rules: flying by looking outside, in clear weather.</dd></div><div><dt>IFR</dt><dd>Instrument Flight Rules: flying by instruments and ATC clearances, including in clouds.</dd></div><div><dt>ATC</dt><dd>Air Traffic Control: controllers who route and separate aircraft.</dd></div><div><dt>nm</dt><dd>Nautical mile, about 1.15 statute miles. Aviation distances use it.</dd></div><div><dt>Cross-country</dt><dd>A flight to another airport, rather than staying in the local pattern.</dd></div><div><dt>Endorsement</dt><dd>An instructor's signed entry in your logbook saying you're ready for something, like a test or a solo.</dd></div><div><dt>Checkride</dt><dd>The practical test: a flight and oral exam with an FAA examiner.</dd></div><div><dt>TAA</dt><dd>Technically Advanced Airplane, with a glass-cockpit display and an integrated autopilot.</dd></div></dl>
+<nav class="pager" aria-label="Previous and next"><a class="pg prev" href="#quiz"><span class="label">&#x2190; Previous</span><span class="pgname">Quiz</span></a><a class="pg next" href="#home"><span class="label">Back to &#x2192;</span><span class="pgname">Overview</span></a></nav>
+</div></main>
+</div>
+<footer><div class="wrap">
+<p>Built from personal study notes on US pilot certificates. Rules change, so check every requirement against <a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-D/part-61" target="_blank" rel="noopener">14 CFR Part 61</a> and <a href="https://www.faa.gov/pilots" target="_blank" rel="noopener">faa.gov</a> before you plan your training.</p>
+<p>Checklist ticks are saved in this browser only.</p></div></footer>
+<script src="app.js?v=9"></script>
+<script src="sky.js?v=9"></script>
+</body>
+</html>
